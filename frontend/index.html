@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>QuestTravels | Holiday Booking</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>QuestTravels</h1>
+    <p>Book Your Dream Holiday</p>
+  </header>
+
+  <main class="container">
+
+    <!-- Booking Form -->
+    <section class="card">
+      <h2>Holiday Booking Form</h2>
+
+      <p id="errorMsg"></p>
+
+      <form id="bookingForm">
+        <input type="hidden" id="bookingId">
+
+        <div class="field">
+          <label>Name</label>
+          <input type="text" id="name" placeholder="Enter your name">
+        </div>
+
+        <div class="field">
+          <label>Email</label>
+          <input type="email" id="email" placeholder="Enter your email">
+        </div>
+
+        <div class="field">
+          <label>Package</label>
+          <select id="package">
+            <option value="">Select Package</option>
+            <option value="Goa" data-price="10000">Goa – ₹10000</option>
+            <option value="Manali" data-price="12000">Manali – ₹12000</option>
+            <option value="Kerala" data-price="15000">Kerala – ₹15000</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label>No. of Persons</label>
+          <input type="number" id="persons" min="1">
+        </div>
+
+        <div class="total-box">
+          Total Price: ₹<span id="total">0</span>
+        </div>
+
+        <button type="submit">Save Booking</button>
+      </form>
+    </section>
+
+    <!-- Booking Table -->
+    <section class="card wide">
+      <h2>Booking Details</h2>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Package</th>
+            <th>Persons</th>
+            <th>Total Price</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody id="bookingTable"></tbody>
+      </table>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
